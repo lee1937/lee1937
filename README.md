@@ -1,5 +1,5 @@
 # 💫 About Me:
-C# Software Engineer by day<br>Learning DevOps, Go, and Rust. Not for any particular reason, just fun
+Laravel Software Engineer by day<br>Learning DevOps, Go, and Rust. Not for any particular reason, just fun
 
 
 ## 🌐 Socials:
